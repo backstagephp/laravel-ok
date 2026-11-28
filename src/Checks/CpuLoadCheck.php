@@ -11,9 +11,9 @@ class CpuLoadCheck extends Check
     protected array $maxLoad;
 
     public function setMaxLoad(
-        float $short = null,
-        float $mid = null,
-        float $long = null,
+        ?float $short = null,
+        ?float $mid = null,
+        ?float $long = null,
     ): static {
         $this->maxLoad = [$short, $mid, $long];
 
