@@ -14,7 +14,7 @@ class StorageCheck extends Check
 
     protected array $disks = [];
 
-    public function path(string $value = null): static
+    public function path(?string $value = null): static
     {
         $this->path = $value;
 
